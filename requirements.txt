@@ -1,0 +1,13 @@
+streamlit>=1.33
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+statsmodels>=0.14
+joblib>=1.4
+pydantic>=2.7
+# Optional (used if available). If installation fails on your machine, the app will fall back to ARIMA.
+prophet>=1.1.5
+python-pptx>=0.6.23
